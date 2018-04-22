@@ -4,14 +4,14 @@
 配置结构在整个串口助手中至关重要，是端口开启所必须的参数，需要与下位机一一对应。
 
 ```
-    public struct ConfigComType
-    {
-        public string PortName;		//端口号
-        public int BaudRate;		//波特率
-        public int DataBits;		//数据位
-        public StopBits StopBits;	//停止位
-        public Parity Parity;		//校验位
-    }
+public struct ConfigComType
+{
+    public string PortName;		//端口号
+    public int BaudRate;		//波特率
+    public int DataBits;		//数据位
+    public StopBits StopBits;	//停止位
+    public Parity Parity;		//校验位
+}
 ```
 
 在这里除`PortName`端口号必须强制绑定一个ComboBox控件，用其他四个参数可根据项目选择绑定或是指定值。
@@ -24,16 +24,16 @@
 
 初始化代码：
 ```
-	ConfigCom cc = new ConfigCom(cbSerial);
-	cc.BaudRate = 9600;
-	cc.DataBits = 8;
-	cc.StopBits = StopBits.One;
-	cc.Parity = Parity.None;
+ConfigCom cc = new ConfigCom(cbSerial);
+cc.BaudRate = 9600;
+cc.DataBits = 8;
+cc.StopBits = StopBits.One;
+cc.Parity = Parity.None;
 ```
 
 当用户连接串口设备，选择对应端口号后，获取配置结构：
 ```
-	ConfigComType configComType = cc.GetConfigComData();
+ConfigComType configComType = cc.GetConfigComData();
 ```
 
 #### 2、绑定配置控件
