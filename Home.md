@@ -12,3 +12,10 @@
 
 ### [二、ConfigCom类](./ConfigCom)
 
+#### [0、配置结构](./ConfigCom#0%E9%85%8D%E7%BD%AE%E7%BB%93%E6%9E%84)
+
+#### [1、简单实现配置工作](./ConfigCom#1%E7%AE%80%E5%8D%95%E5%AE%9E%E7%8E%B0%E9%85%8D%E7%BD%AE%E5%B7%A5%E4%BD%9C)
+
+#### [2、绑定配置控件](./ConfigCom#2%E7%BB%91%E5%AE%9A%E9%85%8D%E7%BD%AE%E6%8E%A7%E4%BB%B6)
+
+#### [3、修改配置参数](./ConfigCom#3%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0)
