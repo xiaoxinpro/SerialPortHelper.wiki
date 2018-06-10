@@ -6,11 +6,11 @@
 ```
 public struct ConfigComType
 {
-    public string PortName;		//端口号
-    public int BaudRate;		//波特率
-    public int DataBits;		//数据位
-    public StopBits StopBits;	//停止位
-    public Parity Parity;		//校验位
+    public string PortName;     //端口号
+    public int BaudRate;        //波特率
+    public int DataBits;        //数据位
+    public StopBits StopBits;   //停止位
+    public Parity Parity;       //校验位
 }
 ```
 
@@ -76,10 +76,10 @@ ConfigCom cc = new ConfigCom(cbSerial, cbBaudRate);
 ConfigCom cc = new ConfigCom(cbSerial);
 
 //绑定数据位控件
-cc.BindDataBitsObj(cbDataBits);				
+cc.BindDataBitsObj(cbDataBits);             
 
 //绑定停止位控件
-cc.BindStopBitsObj(cbStop);					
+cc.BindStopBitsObj(cbStop);                 
 ```
 
 ##### ③ 动态解绑配置控件
@@ -93,10 +93,10 @@ cc.BindStopBitsObj(cbStop);
 ConfigCom cc = new ConfigCom(cbSerial, cbBaudRate, cbDataBits, cbStop, cbParity); 
 
 //解除绑定数据位控件
-cc.BindDataBitsObj(null);	
+cc.BindDataBitsObj(null);   
 
-//解除绑定校验位控件	
-cc.BindParityObj(null);			
+//解除绑定校验位控件 
+cc.BindParityObj(null);         
 ```
 
 这里如果数据位和校验位需要固定参数则需要指定配置参数，将在下一小结中详细描述。
