@@ -115,3 +115,13 @@ cc.DataBits = 7;
 cc.StopBits = StopBits.OnePointFive;
 cc.Parity = Parity.Even;
 ```
+
+#### 4、自定义端口号控件默认选项
+
+使用`SetSerialPortDefaultInfo(string strData)`方法实现设定默认端口，传入的参数为串口设备名称（描述），必须完全比配。
+
+执行此方法后，会自动将最后匹配到的串口号放在`PortName`控件选择种的位置上。
+
+```
+cc.SetSerialPortDefaultInfo("TI CC2540 USB CDC Serial Port");
+```

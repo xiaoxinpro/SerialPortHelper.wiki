@@ -45,3 +45,15 @@ dc.DetectComInterval = 100;
 //打开自动刷新
 dc.Open();
 ```
+
+#### 4、自定义默认COM名称
+
+使用`StrSerialPortDefaultInfo`属性设定串口默认（第一个）的设备描述。
+
+该属性赋值必须完全比配串口设备描述内容才能实现。
+
+配成功的串口设备会在List中第一的位置出现，当多个设备符合条件时，最后一个匹配成功的设备将出现在List第一的位置。
+
+```
+dc.StrSerialPortDefaultInfo = "TI CC2540 USB CDC Serial Port";
+```
