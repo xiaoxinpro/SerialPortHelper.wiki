@@ -10,6 +10,8 @@
 
 #### [3、自定义串口刷新时间间隔](./DetectCom#3%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%B2%E5%8F%A3%E5%88%B7%E6%96%B0%E6%97%B6%E9%97%B4%E9%97%B4%E9%9A%94)
 
+#### [4、自定义默认COM名称](./DetectCom#4%E8%87%AA%E5%AE%9A%E4%B9%89%E9%BB%98%E8%AE%A4com%E5%90%8D%E7%A7%B0)
+
 ### [二、ConfigCom 配置串口类](./ConfigCom)
 
 #### [0、配置结构](./ConfigCom#0%E9%85%8D%E7%BD%AE%E7%BB%93%E6%9E%84)
@@ -19,3 +21,5 @@
 #### [2、绑定配置控件](./ConfigCom#2%E7%BB%91%E5%AE%9A%E9%85%8D%E7%BD%AE%E6%8E%A7%E4%BB%B6)
 
 #### [3、修改配置参数](./ConfigCom#3%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0)
+
+#### [4、自定义端口号控件默认选项](./ConfigCom#4%E8%87%AA%E5%AE%9A%E4%B9%89%E7%AB%AF%E5%8F%A3%E5%8F%B7%E6%8E%A7%E4%BB%B6%E9%BB%98%E8%AE%A4%E9%80%89%E9%A1%B9)
